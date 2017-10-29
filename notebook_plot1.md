@@ -2,8 +2,8 @@
 
 In this graph, I plotted three trends from January 2013 to October 2017 on top of each other - number of deaths from mass shooting in the U.S., U.S. media attention to gun control, and public interest in gun control. 
 
-I merged three datasets, respectively on [mass shooting](http://www.shootingtracker.com/), [media coverage of gun control issues](https://mediacloud.org/), and [google search trend on gun control issues](https://trends.google.com/trends/). Media attention is measured by number of sentences in media coverage that contain "gun control," rescaled to values between 0 and 100. Public interest is measured by google search on "gun control," also scaled to values between 0 and 100. All the data are aggregated at the weekly level. 
+I merged three datasets, respectively on [mass shooting](http://www.shootingtracker.com/), [media coverage of gun control issues](https://mediacloud.org/), and [google search trend on gun control issues](https://trends.google.com/trends/). Media attention is measured by number of sentences in media coverage that contain "gun control," rescaled to values between 0 and 100. Public interest is measured by google search on "gun control," also scaled to values between 0 and 100. All the data are aggregated at the weekly level. I annotated on the plot four most prominent incidents of mass shooting in the past five years - Sandy Hook Elementary shooting, San Bernardino attack, Orlando Pulse Nightclub shooting, and the most recent Las Vegas shooting. 
 
-
+A few interesting features can be observed from this graph. 
 
 
