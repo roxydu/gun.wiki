@@ -1,6 +1,9 @@
 ![](https://raw.githubusercontent.com/roxydu/TDIproject/master/project/Rplot1.png)
 
-In this graph, I plotted three trends from 2013 to October 2017 on top of each other - mass shooting deaths, U.S. media attention to gun control, and public interest in gun control. 
+In this graph, I plotted three trends from January 2013 to October 2017 on top of each other - number of deaths from mass shooting in the U.S., U.S. media attention to gun control, and public interest in gun control. 
 
-The 
+I merged three datasets, respectively on [mass shooting](http://www.shootingtracker.com/), [media coverage of gun control issues](https://mediacloud.org/), and [google search trend on gun control issues](https://trends.google.com/trends/). Media attention is measured by number of sentences in media coverage that contain "gun control," rescaled to values between 0 and 100. Public interest is measured by google search on "gun control," also scaled to values between 0 and 100. All the data are aggregated at the weekly level. 
+
+
+
 
