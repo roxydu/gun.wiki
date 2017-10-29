@@ -2,10 +2,10 @@
 
 In this graph, I plotted three trends from January 2013 to October 2017 on top of each other - number of deaths from mass shooting in the U.S., U.S. media attention to gun control, and public interest in gun control. 
 
-I merged three datasets, respectively on [mass shooting](http://www.shootingtracker.com/), [media coverage of gun control issues](https://mediacloud.org/), and [google search trend on gun control issues](https://trends.google.com/trends/). Media attention is measured by number of sentences in media coverage that contain "gun control," rescaled to values between 0 and 100. Public interest is measured by google search on "gun control," also scaled to values between 0 and 100. All the data are aggregated at the weekly level. 
+I joined and recoded three datasets, respectively on [mass shooting](http://www.shootingtracker.com/), [media coverage of gun control issues](https://mediacloud.org/), and [google search trend on gun control issues](https://trends.google.com/trends/). Media attention is measured by number of sentences in media coverage that contain "gun control," rescaled to values between 0 and 100. Public interest is measured by google search on "gun control," also scaled to values between 0 and 100. All the data are aggregated at the weekly level. 
 
 I annotated on the plot four most prominent incidents of mass shooting in the past five years - Sandy Hook Elementary shooting, San Bernardino attack, Orlando Pulse Nightclub shooting, and the most recent Las Vegas shooting. Since the mass shooting data only goes back to January 2013, Sandy Hook was not reflected by the red line representing mass shooting deaths. However, its aftermath and impacts are captured by the other two trends. 
 
-A few interesting features can be observed from this graph. 
+A few interesting features can be observed from this graph. First, despite the fact that mass shootings are getting increasingly deadly, public interest in the issue of gun control seems to have failed to keep up with the incidents. In the time frame of this dataset, public interest in gun control was the highest after Sandy Hook, but it continued to decline at each of the major incidents annotated on the plot. This, unfortunately, seems to confirm some observers' [concern](https://twitter.com/dpjhodges/status/611943312401002496?lang=en) that Sandy Hook marked a turning point in the gun control debate. 
 
 
