@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/roxydu/TDIproject/master/project/Rplot2.png)
+![](https://raw.githubusercontent.com/roxydu/TDIproject/master/R/Rplot2.png)
 
 This graph contains a scatter plot and a regression line putting public interest against media attention to gun control. Since I am interested in whether public interest follows media coverage, the public interest variable is lagged by one week. The grey area around the line represent the 95% confidence interval. The dots are colored based on number of mass shooting deaths in that particular week. 
 
