@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/roxydu/TDIproject/master/project/Rplot1.png)
+![](https://raw.githubusercontent.com/roxydu/TDIproject/master/R/Rplot1.png)
 
 In this graph, I plotted three trends from January 2013 to October 2017 on top of each other - number of deaths from mass shooting in the U.S., U.S. media attention to gun control, and public interest in gun control. 
 
