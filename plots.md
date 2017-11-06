@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/roxydu/TDIproject/master/R/Rplot1.png)
+![](https://raw.githubusercontent.com/roxydu/gun/master/R/plots/Rplot1.png)
 
 In this graph, I plotted three trends from January 2013 to October 2017 on top of each other - number of deaths from mass shooting in the U.S., U.S. media attention to gun control, and public interest in gun control. 
 
@@ -11,7 +11,7 @@ A few interesting features can be observed from this graph. First, despite the f
 All is not lost, however, given that the media seems to be doing a decent job at keeping up the discourse on gun control. Unlike the blue line, which exhibits a downward trend, the green line representing media attention seems to fluctuate with mass shooting incidents more consistently, and does not show any trend of continuous decline. 
 
 
-![](https://raw.githubusercontent.com/roxydu/TDIproject/master/R/Rplot2.png)
+![](https://raw.githubusercontent.com/roxydu/gun/master/R/plots/Rplot2.png)
 
 This graph contains a scatter plot and a regression line putting public interest against media attention to gun control. Since I am interested in whether public interest follows media coverage, the public interest variable is lagged by one week. The grey area around the line represent the 95% confidence interval. The dots are colored based on number of mass shooting deaths in that particular week. 
 
